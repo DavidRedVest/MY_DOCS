@@ -48,7 +48,9 @@ export default defineConfig({
           text: '嵌入式与底层系统',
           items: [
             {text: '专栏导读', link: '/embedded/embedded'},
-            {text: 'threadx移植实战', link:'/embedded/ThreadX移植实战1/threadx移植实战1'}
+            {text: 'threadx移植实战', link:'/embedded/ThreadX移植实战1/threadx移植实战1'},
+            {text:'写给焦虑追风口的人',link:'/embedded/Transformer 会过时，但底层能力更耐久：写给焦虑追风口的人'},
+            {text:'ThreadX：它为什么能活到今天',link:'/embedded/ThreadX：它为什么能活到今天'}
           ]
         }
       ],
