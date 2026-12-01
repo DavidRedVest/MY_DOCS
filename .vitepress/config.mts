@@ -79,7 +79,8 @@ export default defineConfig({
         {
           text: '阅读与随笔',
           items: [
-            { text: '专栏导读', link: '/notes/notes' }
+            { text: '专栏导读', link: '/notes/notes' },
+            {text:'介绍追忆逝水年华', link:'/notes/追忆逝水年华/介绍追忆逝水年华/介绍追忆逝水年华'}
           ]
         }
       ],
