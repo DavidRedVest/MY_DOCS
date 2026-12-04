@@ -120,8 +120,8 @@ export default defineConfig({
           collapsed: false,
           items: [
             { text: '00. 系统架构与总线拓扑', link: '/projects/omnilink/omnilink-edge/omnilink-edge' },
-            { text: '01. 多传感器采集与中控固件', link: '/projects/omnilink/omnilink-edge/01-中控与传感器' },
-            { text: '02. PC 上位机通信协议与界面', link: '/projects/omnilink/omnilink-edge/02-PC上位机' }
+            { text: '01. 搭建开发环境', link: '/projects/omnilink/omnilink-edge/01-搭建开发环境' },
+            { text: '02. 外设驱动', link: '/projects/omnilink/omnilink-edge/02-驱动开发' }
           ]
         },
         {
