@@ -23,7 +23,7 @@
 ### 2.硬件方案 
 ### 
 
-![](images/hard_describe.png) 
+![](image/hard_describe.png) 
 
 - 上位机：功能强大，方便操作，比如记录历史数据、图像化数据显示、升级硬件程序
 - 中控：在上位机和传感器之间转发数据，当传感器很多时，不使用中控无法快速准确获得各个传感器数据
@@ -46,7 +46,7 @@
 
 中控的Flash划分如下：
 
- ![](images/software_flash_config.png) 
+ ![](image/software_flash_config.png) 
 
 中控上电后，首先运行Bootloader，它根据配置信息决定是否启动App1还是App2，还是运行Bootloader本身。
 
@@ -55,11 +55,11 @@
 
 上位机和中控Bootloader的程序框架如下：
 
-![](images/pc_control_boot.png) 
+![](image/pc_control_boot.png) 
 
 上位机和中控APP的程序框图如下：
 
-![](images/pc_control_app.png)  
+![](image/pc_control_app.png)  
 
 
 
@@ -72,7 +72,7 @@
 
 传感器的Flash划分如下：
 
-![](images/software_flash_config.png)
+![](image/software_flash_config.png)
 
 传感器上电之后，首先运行Bootloader，它根据配置信息决定是否启动APP1或APP2，还是运行Bootloader本身：
 
@@ -81,13 +81,13 @@
 
 中控APP和传感器Bootloader的程序框架如下：
 
-![](images/midcontrol_sensor_comu.png) 
+![](image/midcontrol_sensor_comu.png) 
 
 
 
 中控APP和传感器APP的程序框架如下：
 
-![](images/midcontrol_sensor_app_comu.png)  
+![](image/midcontrol_sensor_app_comu.png)  
 
 
 
