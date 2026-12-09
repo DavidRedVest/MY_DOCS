@@ -122,7 +122,8 @@ export default defineConfig({
             { text: '00. 系统架构与总线拓扑', link: '/projects/omnilink/omnilink-edge/omnilink-edge' },
             { text: '01. 搭建开发环境', link: '/projects/omnilink/omnilink-edge/01-搭建开发环境' },
             { text: '02. 外设驱动', link: '/projects/omnilink/omnilink-edge/02-驱动开发' },
-            { text: '03. FreeRTOS移植', link: '/projects/omnilink/omnilink-edge/03-FreeRTOS移植' }
+            { text: '03. FreeRTOS移植', link: '/projects/omnilink/omnilink-edge/03-FreeRTOS移植' },
+            { text: '04. 串口最高效的使用方式', link: '/projects/omnilink/omnilink-edge/04-串口最高效的使用方式' },
           ]
         },
         {
