@@ -124,6 +124,8 @@ export default defineConfig({
             { text: '02. 外设驱动', link: '/projects/omnilink/omnilink-edge/02-驱动开发' },
             { text: '03. FreeRTOS移植', link: '/projects/omnilink/omnilink-edge/03-FreeRTOS移植' },
             { text: '04. 串口最高效的使用方式', link: '/projects/omnilink/omnilink-edge/04-串口最高效的使用方式' },
+            { text: '05. USB移植', link: '/projects/omnilink/omnilink-edge/05-USB移植' },
+            { text: '06. USB理论知识', link: '/projects/omnilink/omnilink-edge/06-USB理论知识' },
           ]
         },
         {
